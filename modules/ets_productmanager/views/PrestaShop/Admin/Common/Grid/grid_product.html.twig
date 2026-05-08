@@ -1,0 +1,12 @@
+{% extends constant('_PS_VERSION_')|number_format >= 8 ? '@!PrestaShop/Admin/Common/Grid/grid.html.twig':'PrestaShopBundle:Admin/Common/Grid:grid.html.twig' %}
+{% block grid_table_row %}
+    {% if module_ets_productmanager is defined and module_ets_productmanager %}
+        <div class="row">
+            <div class="col-sm">
+                {{ include('@PrestaShop/Admin/Common/Grid/Blocks/table_product.html.twig', {'grid': grid}) }}
+            </div>
+        </div>
+    {% else %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

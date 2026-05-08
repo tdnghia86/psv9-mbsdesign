@@ -1,0 +1,20 @@
+# https://devdocs.prestashop.com/8/modules/concepts/services/
+services:
+    PrestaShop\Module\ChangeProductCreationDate\Form\Modifier\ProductFormModifier:
+        autowire: true
+        public: true
+        arguments:
+            $translator: '@translator'
+            $formBuilderModifier: '@form.form_builder_modifier'
+
+    PrestaShop\Module\ChangeProductCreationDate\CQRS\CommandHandler\UpdateProductCreationDateCommandHandler:
+        class: PrestaShop\Module\ChangeProductCreationDate\CQRS\CommandHandler\UpdateProductCreationDateCommandHandler
+        tags:
+            - name: tactician.handler
+              command: PrestaShop\Module\ChangeProductCreationDate\CQRS\Command\UpdateProductCreationDateCommand
+
+    PrestaShop\Module\ChangeProductCreationDate\CQRS\CommandBuilder\ProductCreationDateCommandsBuilder:
+        class: PrestaShop\Module\ChangeProductCreationDate\CQRS\CommandBuilder\ProductCreationDateCommandsBuilder
+        # This tag is important. Core product command builder finds this builder by the tag
+        tags: ['core.product_command_builder']
+

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>lgcookieslaw</name>
+    <displayName><![CDATA[EU Cookie Law (Notification Banner + Cookie Blocker)]]></displayName>
+    <version><![CDATA[2.1.13]]></version>
+    <description><![CDATA[Display a cookie banner and block cookies before getting the user consent.]]></description>
+    <author><![CDATA[L&iacute;nea Gr&aacute;fica]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+	<confirmUninstall><![CDATA[Do you want to uninstall this module?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

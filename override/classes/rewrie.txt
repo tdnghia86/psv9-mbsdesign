@@ -1,0 +1,7 @@
+eshop/{categories}/{id:-}{id_product_attribute:-}{rewrite}.html
+eshop/{id:-}{rewrite}.html
+supplier/{rewrite}
+brand/{rewrite}
+content/{rewrite}
+content/category/{rewrite}
+module/{module}{/:controller}

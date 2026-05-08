@@ -1,0 +1,45 @@
+/***************************************************
+  Mixins Themes 
+/***************************************************/
+/* Mixin Normal*/
+/* Mixin Clear */
+/* Mixin Border */
+/*background RGBA
+============================================*/
+/***************************************************
+  Mixins RTL Themes 
+/***************************************************/
+/************************************ 
+	Override Bootstrap 
+*************************************/
+/**
+ * Web Application Prefix Apply For Making Owner Styles
+ */
+/**
+ *   Blocks Layout Selectors 
+ */
+/***********************************************************************/
+/*footer 6*/
+.footer-container {
+  border-top: 0;
+  padding: 0; }
+
+.footer-center {
+  padding-bottom: 0; }
+
+.footer-bottom {
+  border-top: 0;
+  padding: 0; }
+  .footer-bottom .box-coppyright {
+    border-top: 1px solid #e5e5e5;
+    margin: 0;
+    padding: 30px 0; }
+    .footer-bottom .box-coppyright .ApColumn {
+      padding: 0; }
+
+.block_newsletter .input-wrapper button i {
+  display: inline-block; }
+.block_newsletter .input-wrapper button span {
+  display: none; }
+
+/*# sourceMappingURL=footerposition1509772917.css.map */

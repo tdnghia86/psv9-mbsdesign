@@ -1,0 +1,80 @@
+/***************************************************
+  Mixins Themes 
+/***************************************************/
+/* Mixin Normal*/
+/* Mixin Clear */
+/* Mixin Border */
+/*background RGBA
+============================================*/
+/***************************************************
+  Mixins RTL Themes 
+/***************************************************/
+/************************************ 
+	Override Bootstrap 
+*************************************/
+/**
+ * Web Application Prefix Apply For Making Owner Styles
+ */
+/**
+ *   Blocks Layout Selectors 
+ */
+/***********************************************************************/
+.quickview .modal-dialog {
+  width: calc(100% - 40px);
+  max-width: 64rem; }
+.quickview .modal-content {
+  min-height: 31.25rem; }
+.quickview .modal-header {
+  border: none;
+  padding: 10px;
+  background: none; }
+.quickview .modal-body {
+  min-height: 28.88rem; }
+.quickview .modal-footer {
+  padding: 5px 30px; }
+.quickview .layer {
+  display: none; }
+.quickview .product-cover img {
+  width: 95%; }
+.quickview .arrows-product-fake {
+  display: none; }
+.quickview .images-container {
+  position: relative;
+  z-index: 1;
+  text-align: center; }
+  .quickview .images-container .product-cover {
+    padding-right: 90px; }
+    .rtl .quickview .images-container .product-cover {
+      padding-left: 90px;
+      padding-right: inherit; }
+  .quickview .images-container .product-thumb-images {
+    position: absolute;
+    top: 20px;
+    right: 0px;
+    width: 80px;
+    z-index: 9; }
+.quickview .product-thumb-images {
+  position: relative; }
+  .quickview .product-thumb-images .slick-list {
+    margin-left: 0px;
+    margin-right: 0px; }
+    .quickview .product-thumb-images .slick-list .slick-slide {
+      padding-left: 0px;
+      padding-right: 0px; }
+.quickview .social-sharing {
+  margin: 0; }
+.quickview .product-flags {
+  text-align: left; }
+  .rtl .quickview .product-flags {
+    text-align: right; }
+  .quickview .product-flags li.product-flag span {
+    margin: 2px 5px;
+    padding: 0;
+    border-radius: 0;
+    display: inline-block;
+    padding-bottom: 2px;
+    border-bottom: 1px solid;
+    margin-bottom: 5px;
+    font-weight: 600; }
+
+/*# sourceMappingURL=quickview.css.map */

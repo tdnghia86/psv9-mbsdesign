@@ -1,0 +1,123 @@
+{# **
+ * Copyright since 2007 PrestaShop SA and Contributors
+ * PrestaShop is an International Registered Trademark & Property of PrestaShop SA
+ *
+ * NOTICE OF LICENSE
+ *
+ * This source file is subject to the Open Software License (OSL 3.0)
+ * that is bundled with this package in the file LICENSE.md.
+ * It is also available through the world-wide-web at this URL:
+ * https://opensource.org/licenses/OSL-3.0
+ * If you did not receive a copy of the license and are unable to
+ * obtain it through the world-wide-web, please send an email
+ * to license@prestashop.com so we can send you a copy immediately.
+ *
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade PrestaShop to newer
+ * versions in the future. If you wish to customize PrestaShop for your
+ * needs please refer to https://devdocs.prestashop.com/ for more information.
+ *
+ * @author    PrestaShop SA and Contributors <contact@prestashop.com>
+ * @copyright Since 2007 PrestaShop SA and Contributors
+ * @license   https://opensource.org/licenses/OSL-3.0 Open Software License (OSL 3.0)
+ * #}
+
+{{ renderhook('displayAdminGridTableBefore', {
+    grid: grid,
+    legacy_controller: app.request.attributes.get('_legacy_controller'),
+    controller: app.request.attributes.get('_controller')
+})
+}}
+
+{{ form_start(grid.filter_form, {attr: {id: grid.id ~ '_filter_form', class: 'table-responsive'}}) }}
+
+<table class="grid-table js-grid-table table {% if is_ordering_column(grid) %}grid-ordering-column{% endif %} {% if grid.attributes.is_empty_state %}border-0{% endif %}"
+       id="{{ grid.id }}_grid_table"
+       data-query="{{ grid.data.query }}"
+       data-limit="{{ grid.pagination.limit }}"
+       data-offset="{{ grid.pagination.offset }}"
+       data-total="{{ grid.data.records_total }}"
+>
+    <thead class="thead-default">
+    {% block grid_table_head %}
+        {{ include('@PrestaShop/Admin/Common/Grid/Blocks/Table/headers_row.html.twig', {grid: grid}) }}
+        {% if grid.actions.bulk|length > 0 or grid.filter_form|length > 1 %}
+            {{ include('@PrestaShop/Admin/Common/Grid/Blocks/Table/filters_row.html.twig', {grid: grid}) }}
+        {% endif %}
+    {% endblock %}
+    </thead>
+    <tbody>
+    {% block grid_table_body %}
+        {% if grid.data.records is not empty %}
+            {% for record in grid.data.records %}
+                <tr data-product-id="{{ record.id_product }}">
+
+                    {% for column in grid.columns %}
+                        <td
+                                {% if column.type == 'identifier' %}data-identifier="{{ record[column.id] }}"{% endif %}
+                                class="{{ column.type }}-type column-{{ column.id }} column {{ column.id }} {# {% if column.options.clickable is defined and column.options.clickable %} clickable{% endif %} #}{% if column.options.alignment is defined and column.options.alignment %} text-{{ column.options.alignment }}{% endif %}"
+                        >
+                            <div class="ets_td {% if column.id in  fieldInputs %} has_input {% endif %}">
+                                {% if column.id in  fieldInputs   %}
+                                    <div class="span_change_product content">
+                                {% endif %}
+                                {% if column.id in fieldPopups  %}
+                                    <div class="popup_change_product">
+                                        <div class="content">
+                                            <div class="content_info">
+                                {% endif %}
+                                {% if column.id=='actions' %}
+                                    <div class="span_change_product" style="display: inline">
+                                {% endif %}
+                                    {% if column.id in ['categories','features', 'combinations','related_product','tags','specific_prices','customization','attached_files','suppliers','selectedCarriers'] %}
+                                        {{ record[column.id]|raw }}
+                                    {% else %}
+                                        {{ column_content(record, column, grid) }}
+                                    {% endif %}
+                                {% if column.id in fieldInputs or  column.id in fieldPopups  %}
+                                        {% if column.id in fieldPopups %}
+                                            </div>
+                                            </div>
+                                            <a class="btn tooltip-link product-edit-popup" href="#" title="Edit" onclick="etsGetFormPopupProduct($(this),'{{column.id}}');return false;">
+
+                                                <svg class="w_14 h_14" width="14" height="14" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M491 1536l91-91-235-235-91 91v107h128v128h107zm523-928q0-22-22-22-10 0-17 7l-542 542q-7 7-7 17 0 22 22 22 10 0 17-7l542-542q7-7 7-17zm-54-192l416 416-832 832h-416v-416zm683 96q0 53-37 90l-166 166-416-416 166-165q36-38 90-38 53 0 91 38l235 234q37 39 37 91z"/>
+                                                </svg>
+                                            </a>
+                                        {% endif %}
+                                    </div>
+                                {% endif %}
+                                {% if column.id=='actions' %}
+                                    </div>
+                                        <div class="group-action-update-product" style="display:none">
+                                            <button class="btn btn-default" type="button" name="submitProductChangeInLine"><i class="icon-ok"></i> Update</button>
+                                            <button class="btn btn-default cancel_product_change_link" type="button"><i class="icon-remove"></i> Cancel</button>
+                                        </div>
+                                {% endif %}
+                                {% if column.id=="bulk" %}
+                                    <input type="hidden" name="id_product" value="{{record.id_product}}" />
+                                    <input type="hidden" name="id_tax_rules_group" value="{{record.id_tax_rules_group}}" id="id_tax_rules_group" />
+                                {% endif %}
+                            </div>
+
+                        </td>
+                    {% endfor %}
+                </tr>
+            {% endfor %}
+        {% else %}
+            {{ include('@PrestaShop/Admin/Common/Grid/Blocks/Table/empty_row.html.twig', {grid: grid}) }}
+        {% endif %}
+    {% endblock %}
+    </tbody>
+    {% block grid_table_footer %}{% endblock %}
+</table>
+
+{{ form_end(grid.filter_form) }}
+
+{{ renderhook('displayAdminGridTableAfter', {
+    grid: grid,
+    legacy_controller: app.request.attributes.get('_legacy_controller'),
+    controller: app.request.attributes.get('_controller')
+})
+}}

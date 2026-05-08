@@ -1,0 +1,44 @@
+{**
+ * 2007-2026 PrestaShop
+ *
+ * NOTICE OF LICENSE
+ *
+ * This source file is subject to the Academic Free License (AFL 3.0)
+ * that is bundled with this package in the file LICENSE.txt.
+ * It is also available through the world-wide-web at this URL:
+ * http://opensource.org/licenses/afl-3.0.php
+ * If you did not receive a copy of the license and are unable to
+ * obtain it through the world-wide-web, please send an email
+ * to license@prestashop.com so we can send you a copy immediately.
+ *
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade PrestaShop to newer
+ * versions in the future. If you wish to customize PrestaShop for your
+ * needs please refer to http://www.prestashop.com for more information.
+ *
+ * @author    Boxtal
+ * @copyright 2007-2026 PrestaShop SA / 2018-2026 Boxtal
+ * @license   http://opensource.org/licenses/afl-3.0.php  Academic Free License (AFL 3.0)
+ * International Registered Trademark & Property of PrestaShop SA
+ *}<script>
+    var pluginData = pluginData ? pluginData : { };
+    pluginData['bx'] = pluginData['bx'] ? pluginData['bx'] : { };
+    pluginData['bx'].translation = {
+        error: {
+                carrierNotFound: "{$translation.error.carrierNotFound|escape:'quotes':'UTF-8'}",
+                couldNotSelectPoint: "{$translation.error.couldNotSelectPoint|escape:'quotes':'UTF-8'}",
+                webglNotSupported: "{$translation.error.webglNotSupported|escape:'quotes':'UTF-8'}"
+        },
+        text: {
+                chooseParcelPoint: "{$translation.text.chooseParcelPoint|escape:'quotes':'UTF-8'}",
+                closeMap: "{$translation.text.closeMap|escape:'quotes':'UTF-8'}",
+                closedLabel: "{$translation.text.closedLabel|escape:'quotes':'UTF-8'}",
+        },
+        distance: "{$translation.distance|escape:'quotes':'UTF-8'}",
+    }
+    pluginData['bx'].mapLogoImageUrl = unescape("{$mapLogoImageUrl|escape:'url':'UTF-8'}");
+    pluginData['bx'].mapLogoHrefUrl = unescape("{$mapLogoHrefUrl|escape:'url':'UTF-8'}");
+    pluginData['bx'].ajaxUrl = unescape("{$link->getModuleLink($module, 'ajax', array())|escape:'url':'UTF-8'}");
+    pluginData['bx'].token = "{$token|escape:'quotes':'UTF-8'}";
+</script>

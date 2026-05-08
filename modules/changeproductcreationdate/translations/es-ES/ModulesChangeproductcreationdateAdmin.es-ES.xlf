@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="admin_bcw" source-language="es-ES" target-language="es-ES" datatype="plaintext">
+    <body>
+      <trans-unit id="21f7b5b011f253b35340528b7f190282">
+        <source>Product creation date</source>
+        <target>Fecha de creación del producto</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="072eb3ce2d1c14f19ad1d42cc9375d71">
+        <source>Change product creation date from product add/edit form</source>
+        <target>Cambiar la fecha de creación del producto desde el formulario de administración del producto</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="7418ff56e6f067598f71861af04a86bd">
+        <source>Technical error ! Unable to contact update controller. If this problem persists please reset this module.</source>
+        <target>Error tecnico ! No se puede contactar con el controlador de actualización. Si este problema persiste, reinicie este módulo.</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="dd646255ef4325252a890e419e6c5af4">
+        <source>Creation date has been updated successfully for all your shops.</source>
+        <target>La fecha de creación se ha actualizado correctamente para todas sus tiendas.</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="a084f832721a176d6c34709271584d48">
+        <source>Creation date has been updated successfully for the current shop.</source>
+        <target>La fecha de creación se ha actualizado correctamente para la tienda actual.</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="55e7642c194de9d7f9fab2e8967efe7a">
+        <source>An error occured while updating creation date. At least one of your shop has not been updated. Please try again.</source>
+        <target>Se produjo un error al actualizar la fecha de creación. Al menos uno de su tienda no ha sido actualizado. Inténtalo de nuevo.</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="508222bae11dbff29c265cd924ea241f">
+        <source>An error occured while retrieving product. Please refresh this page and try again.</source>
+        <target>Se produjo un error al recuperar el producto. Actualice esta página e intente nuevamente.</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="f5d3e38e6efcc56acbb0f2ee1af3baf2">
+        <source>Invalid date. Please correct it then submit it again</source>
+        <target>Fecha invalida. Por favor corríjalo y envíelo nuevamente</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="93a9163650d10672889f6257c9c0ca5c">
+        <source>Change product creation date</source>
+        <target>Cambiar fecha de creación del producto</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="b89e6ab0923013030c7c29b8f2eca4c9">
+        <source>Select new creation date</source>
+        <target>Seleccionar nueva fecha de creación</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="f7a1787e759e8eb6b908b75a994f0762">
+        <source>Use the form below to update this product's creation date in database</source>
+        <target>Use el siguiente formulario para actualizar la fecha de creación de este producto en la base de datos</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="b7a8e3baa91ca5a19140b98248454036">
+        <source>Product creation date :</source>
+        <target>Fecha de creación del producto:</target>
+        <note>Line: </note>
+      </trans-unit>
+      <trans-unit id="8510d90676739c2fc9517a8a9c38ac47">
+        <source>Save new date</source>
+        <target>Guardar la nueva fecha</target>
+        <note>Line: </note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

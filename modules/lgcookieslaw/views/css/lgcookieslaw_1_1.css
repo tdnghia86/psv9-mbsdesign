@@ -1,0 +1,94 @@
+
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e {
+    display: none;
+    z-index: 10000001;
+    position: fixed;
+    left: 0;
+    width: 100%;
+    padding: 16px 0;
+    color: #FFF;
+    font-family: 'Noto Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 20px;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e a {
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e a:hover {
+    text-decoration: none;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e .lgcookieslaw-link-container {
+    margin-top: 8px;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e .lgcookieslaw-link-container a.lgcookieslaw-link:not(:first-child) {
+    margin-left: 7px;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e.lgcookieslaw-banner-top {
+    top: 0;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e.lgcookieslaw-banner-bottom {
+    bottom: 0;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e.lgcookieslaw-banner-floating {
+    width: 40%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e.lgcookieslaw-banner-floating > .container {
+    display: table-cell;
+}
+@media only screen and (max-width: 767px) {
+    .lgcookieslaw-banner_74b63c0f45be98527843b56aadc9074e .container {
+        padding: 15px !important;
+        width: 100%;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .lgcookieslaw-banner_74b63c0f45be98527843b56aadc9074e .container {
+        vertical-align: middle;
+        max-width: 100%;
+        margin: auto;
+    }
+}
+
+#lgcookieslaw_fixed_button,
+.lgcookieslaw-banner-74b63c0f45be98527843b56aadc9074e {
+    background-color: rgba(59,59,59,0.9);
+    color: #FFFFFF !important;
+    -webkit-box-shadow: 0px 1px 5px 0px #707070;
+    -moz-box-shadow: 0px 1px 5px 0px #707070;
+    box-shadow: 0px 1px 5px 0px #707070;
+}
+#lgcookieslaw_fixed_button svg {
+    fill: #ffffff;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e .lgcookieslaw-banner-message p {
+    color: #FFFFFF !important;
+}
+#lgcookieslaw_banner_74b63c0f45be98527843b56aadc9074e .lgcookieslaw-banner-message a {
+    color: #FFFFFF !important;
+    border-bottom: 1px solid #FFFFFF;
+}
+.lgcookieslaw-modal-header {
+    border-top: 4px solid #000000 !important;
+}
+.lgcookieslaw-slider-checked {
+    box-shadow: 0 0 1px #000000 !important;
+}
+.lgcookieslaw-button-container .lgcookieslaw-accept-button,
+.lgcookieslaw-modal .lgcookieslaw-accept-button,
+.lgcookieslaw-modal .lgcookieslaw-badge,
+.lgcookieslaw-slider.lgcookieslaw-slider-checked {
+    color: #FFFFFF !important;
+    background: #000000 !important;
+    border-color: #000000 !important;
+}
+.lgcookieslaw-button-container .lgcookieslaw-reject-button,
+.lgcookieslaw-modal .lgcookieslaw-reject-button {
+    color: #FFFFFF !important;
+    background: #000000 !important;
+}
+

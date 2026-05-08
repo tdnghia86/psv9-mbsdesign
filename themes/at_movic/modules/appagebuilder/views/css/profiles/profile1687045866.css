@@ -1,0 +1,232 @@
+.box-nommail {
+  padding: 60px 0 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  position: relative; }
+  .box-nommail:before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    border-bottom: 1px solid #fff;
+    transform: translateX(-50%);
+    opacity: 0.2; }
+  @media (max-width: 767px) {
+    .box-nommail {
+      display: block;
+      padding: 40px 0 20px; }
+      .box-nommail .ApColumn {
+        width: 100%; } }
+  .box-nommail .block.ApHtml h4.title_block {
+    font-size: 3em;
+    text-transform: none;
+    margin: 0;
+    padding: 0 0 0 40px;
+    position: relative; }
+    .box-nommail .block.ApHtml h4.title_block:before {
+      content: "\f18e";
+      font-family: 'FontAwesome';
+      position: absolute;
+      top: 0;
+      left: 0;
+      font-weight: 400;
+      transform: scale(0.7); }
+    @media (max-width: 991px) {
+      .box-nommail .block.ApHtml h4.title_block {
+        font-size: 2.5em; } }
+    @media (max-width: 480px) {
+      .box-nommail .block.ApHtml h4.title_block {
+        font-size: 2em; } }
+  .box-nommail .block.ApHtml .block_content {
+    letter-spacing: 1px;
+    font-weight: 300;
+    padding: 0 0 0 40px; }
+  .box-nommail .block_newsletter .col-conditions,
+  .box-nommail .block_newsletter #block-newsletter-label {
+    display: none; }
+  .box-nommail .block_newsletter .input-wrapper input {
+    height: 50px;
+    padding: 10px 10px;
+    height: 50px;
+    border: 1px solid #fff;
+    background: none;
+    border-right: 0px;
+    width: 100%;
+    outline: 0;
+    color: inherit; }
+  .box-nommail .block_newsletter .input-wrapper button {
+    background: #fff;
+    border-color: #fff;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0; }
+    .box-nommail .block_newsletter .input-wrapper button i {
+      display: none; }
+    .box-nommail .block_newsletter .input-wrapper button span {
+      display: block; }
+
+.color-white {
+  color: #fff; }
+  .color-white h1, .color-white h2, .color-white h3, .color-white h4, .color-white h5, .color-white h6, .color-white a {
+    color: inherit; }
+
+div.box-coppy2 {
+  border-top: 0;
+  position: relative; }
+  div.box-coppy2:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100vw;
+    border-bottom: 1px solid #fff;
+    transform: translateX(-50%);
+    opacity: 0.2; }
+
+.box-nompro2 {
+  padding: 130px 7% 90px; }
+  @media (max-width: 991px) {
+    .box-nompro2 {
+      padding: 80px 7% 50px; } }
+  @media (max-width: 767px) {
+    .box-nompro2 {
+      padding: 60px 7% 40px; } }
+  @media (max-width: 480px) {
+    .box-nompro2 {
+      padding: 50px 0 30px; } }
+  .box-nompro2 .ApColumn .title_block {
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 400; }
+  .box-nompro2 .sub-title-widget {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 1.5em !important; }
+    @media (max-width: 991px) {
+      .box-nompro2 .sub-title-widget {
+        font-size: 2em; } }
+
+.box-header3 .popup-over a.popup-title i {
+  display: inline-block;
+  font-size: 21px;
+  vertical-align: middle; }
+
+.thumbnail-container a.product-thumbnail {
+  padding-bottom: 100%; }
+
+.plist-dsimple .thumbnail-container .product-meta {
+  text-align: center; }
+
+.plist-dsimple .thumbnail-container .pro3-btn {
+  text-align: center; }
+  .plist-dsimple .thumbnail-container .pro3-btn > div:last-child {
+    margin-right: 0; }
+
+.AppButton .btn {
+  font-size: 14px;
+  text-transform: none;
+  color: #333;
+  border: 1px solid #333;
+  background: none;
+  padding: 10px 35px; }
+  .AppButton .btn:hover {
+    background: #333;
+    color: #fff; }
+
+.box-smarttop1 .leo-megamenu .navbar-nav {
+  text-align: center; }
+
+.owl-theme .owl-controls span {
+  transition: all .4s;
+  background: #ddd; }
+
+.owl-theme .owl-controls .owl-page.active span,
+.owl-theme .owl-controls.clickable .owl-page:hover span {
+  background: #ddd;
+  transform: scale(1.3); }
+
+.box-h4bn2 {
+  padding-bottom: 0; }
+
+.box-iconh6 {
+  padding-top: 90px;
+  position: relative; }
+  @media (max-width: 991px) {
+    .box-iconh6 {
+      padding-top: 80px; } }
+  @media (max-width: 767px) {
+    .box-iconh6 {
+      padding-top: 60px; } }
+  @media (max-width: 480px) {
+    .box-iconh6 {
+      padding-top: 40px; } }
+  .box-iconh6:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100vw;
+    border-bottom: 1px solid #ddd;
+    transform: translateX(-50%); }
+
+@media (max-width: 991px) {
+  .box-top .col-logo {
+    padding: 0; }
+
+  .box-top .h-logo {
+    padding: 0;
+    height: 80px;
+    line-height: 80px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%); }
+
+  .box-top .col-info, .box-top .col-menu {
+    padding-top: 0; }
+
+  .box-top .h-logo img {
+    max-height: 70px; }
+
+  .box-top {
+    padding-top: 0; }
+
+  .box-nompro2 .sub-title-widget {
+    margin-bottom: 1em !important; } }
+@media (max-width: 575px) {
+  .box-top #leo_search_block_top #leosearchtopbox {
+    right: -10px; }
+
+  .box-top #leo_search_block_top .title_block {
+    width: 30px; }
+
+  .box-top .col-info .popup-over a.popup-title,
+  .box-top .col-info .wislish-button .ap-btn-wishlist,
+  .box-top .col-info #_desktop_cart .header {
+    min-width: 30px; } }
+.box-footertop2 .ApHtml table {
+  margin: 1em 0; }
+
+.box-footertop2 .ApHtml td {
+  padding: 5px 0; }
+
+.box-footertop2 .ApRawHtml li {
+  display: inline-block;
+  vertical-align: top; }
+  .box-footertop2 .ApRawHtml li a {
+    display: block;
+    padding: 10px; }
+.box-footertop2 .ApRawHtml i {
+  font-size: 14px; }
+
+.box-footertop2 .ApHtml td i {
+  font-size: 14px;
+  color: inherit; }
+
+.footer-container .ApColumn .title_block {
+  font-size: 14px; }
+
+/*# sourceMappingURL=profile1687045866.css.map */

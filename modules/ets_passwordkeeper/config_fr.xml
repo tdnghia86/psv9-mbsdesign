@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>ets_passwordkeeper</name>
+    <displayName><![CDATA[PrestaShop Password Keeper]]></displayName>
+    <version><![CDATA[1.0.6]]></version>
+    <description><![CDATA[Conservez les anciens mots de passe lors de la migration de donn&eacute;es entre les sites Web PrestaShop &agrave; l&#039;aide d&#039;un module de migration]]></description>
+    <author><![CDATA[PrestaHero]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dataSample>
+  <configurations>
+    <config><name><![CDATA[AP_INSTALLED_LEOFEATURE]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_COMPARATOR_MAX_ITEM]]></name><value><![CDATA[3]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_CORRECT_MOUDLE]]></name><value><![CDATA[2.2.2]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_DEFAULT_TAB]]></name><value><![CDATA[#fieldset_2_2]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_AJAXCART]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_BUTTON_QUANTITY_ALLCART]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_DROPDOWN_DEFAULTCART]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_DROPDOWN_FLYCART]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_FLYCART_EFFECT]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_INPUTQUANTITY]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_NOTIFICATION]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_OVERLAYBACKGROUND_ALLCART]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_PRODUCTCOMPARE]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_PRODUCTWISHLIST]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_PRODUCT_REVIEWS]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_SELECTATTRIBUTE]]></name><value><![CDATA[]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_UPDATELABEL]]></name><value><![CDATA[]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_ENABLE_UPDATE_QUANTITY_ALLCART]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_HEIGHT_CARTITEM_ALLCART]]></name><value><![CDATA[115]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_NUMBER_CARTITEM_DISPLAY_ALLCART]]></name><value><![CDATA[3]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_HORIZONTAL_FLYCART]]></name><value><![CDATA[left]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_HORIZONTAL_NOTIFICATION]]></name><value><![CDATA[right]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_HORIZONTAL_UNIT_FLYCART]]></name><value><![CDATA[pixel]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_HORIZONTAL_UNIT_NOTIFICATION]]></name><value><![CDATA[percent]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_HORIZONTAL_VALUE_FLYCART]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_HORIZONTAL_VALUE_NOTIFICATION]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_VERTICAL_FLYCART]]></name><value><![CDATA[bottom]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_VERTICAL_NOTIFICATION]]></name><value><![CDATA[bottom]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_VERTICAL_UNIT_FLYCART]]></name><value><![CDATA[pixel]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_VERTICAL_UNIT_NOTIFICATION]]></name><value><![CDATA[pixel]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_VERTICAL_VALUE_FLYCART]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_POSITION_VERTICAL_VALUE_NOTIFICATION]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCTATTRIBUTE_SHOW_LABLE]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCTATTRIBUTE_TYPE]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_ALLOW_GUESTS]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_ALLOW_REPORT_BUTTON]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_ALLOW_USEFULL_BUTTON]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_DNREVIEW]]></name><value><![CDATA[]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_DREVIEW]]></name><value><![CDATA[]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_MINIMAL_TIME]]></name><value><![CDATA[30]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_PRODUCT_REVIEWS_MODERATE]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_COMBINATION_ALLCART]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_CUSTOMIZATION_ALLCART]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_NUMBER_PRODUCT_REVIEWS_LISTPRODUCT]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_POPUP]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_PRODUCTCOMPARE_LISTPRODUCT]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_PRODUCTCOMPARE_PRODUCTPAGE]]></name><value><![CDATA[0]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_PRODUCTWISHLIST_LISTPRODUCT]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_PRODUCTWISHLIST_PRODUCTPAGE]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_PRODUCT_REVIEWS_LISTPRODUCT]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_SHOW_ZERO_PRODUCT_REVIEWS_LISTPRODUCT]]></name><value><![CDATA[1]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_TYPE_DROPDOWN_DEFAULTCART]]></name><value><![CDATA[dropdown]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_TYPE_DROPDOWN_FLYCART]]></name><value><![CDATA[slidebar_bottom]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_TYPE_EFFECT_FLYCART]]></name><value><![CDATA[fade]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_TYPE_POSITION_FLYCART]]></name><value><![CDATA[fixed]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_WIDTH_CARTITEM_ALLCART]]></name><value><![CDATA[265]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_WIDTH_NOTIFICATION]]></name><value><![CDATA[100]]></value></config>
+    <config><name><![CDATA[LEOFEATURE_WIDTH_UNIT_NOTIFICATION]]></name><value><![CDATA[percent]]></value></config>
+</configurations>
+
+<fields objectName="ProductReviewGrade" objectFile="ProductReviewGrade.php" searchField="">
+  <field><id>1</id><id_product_review>1</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>4</grade></field>
+  <field><id>2</id><id_product_review>2</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>3</id><id_product_review>3</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>4</id><id_product_review>4</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>5</id><id_product_review>5</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>6</id><id_product_review>6</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>7</id><id_product_review>7</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>8</id><id_product_review>8</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>9</id><id_product_review>9</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>10</id><id_product_review>10</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>11</id><id_product_review>11</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>12</id><id_product_review>12</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>13</id><id_product_review>13</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>14</id><id_product_review>14</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>15</id><id_product_review>15</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>16</id><id_product_review>16</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>17</id><id_product_review>17</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>4</grade></field>
+  <field><id>18</id><id_product_review>18</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>19</id><id_product_review>19</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>20</id><id_product_review>20</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>21</id><id_product_review>21</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>22</id><id_product_review>22</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+  <field><id>23</id><id_product_review>23</id_product_review><id_product_review_criterion>1</id_product_review_criterion><grade>5</grade></field>
+</fields>
+<fields objectName="ProductReviewCriterion" objectFile="ProductReviewCriterion.php" searchField="">
+  <field><id>1</id><id_product_review_criterion_type>1</id_product_review_criterion_type><active>1</active><name><fr><![CDATA[Quality]]></fr><en><![CDATA[Quality]]></en><gb><![CDATA[Quality]]></gb></name></field>
+</fields>
+<fields objectName="ProductReview" objectFile="ProductReview.php" searchField="">
+  <field><id>1</id><id_product>7</id_product><id_customer>4</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Thibault SAMUEL]]></customer_name><title><![CDATA[Magnifique !]]></title><content><![CDATA[Je suis très satisfait de cette table qui convient parfaitement à mon salon]]></content><grade>4</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>2</id><id_product>257</id_product><id_customer>4</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Thibault SAMUEL]]></customer_name><title><![CDATA[Une merveille !]]></title><content><![CDATA[La suspension est exactement ce que j'attendais, aérienne, naturelle, un très beau produit, je ne regrette pas du tout mon achat !! Merci ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>3</id><id_product>15</id_product><id_customer>12</id_customer><id_guest>0</id_guest><customer_name><![CDATA[sabrina Abla]]></customer_name><title><![CDATA[Superbe suspension !]]></title><content><![CDATA[Très satisfaite de ma commande. Le rendu est super beau ! Délais de livraison rapide.]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>4</id><id_product>134</id_product><id_customer>37</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Barbara LUCE]]></customer_name><title><![CDATA[Magnifique Lampe]]></title><content><![CDATA[Première commande passée chez MBS Design et je ne suis pas déçue! 
+
+Livraison en 3 jours ouvrés, magnifique lampe et service client au top :) 
+
+Je recommande! 
+
+Barbara ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>5</id><id_product>284</id_product><id_customer>9</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Cécile JAIME]]></customer_name><title><![CDATA[Applique cannage screen]]></title><content><![CDATA[J'ai acheté 2 merveilleuses appliques screen en cannage naturel, je ne me lasse pas de les contempler, en plein jour c'est une véritable tableau décoratif qui habille parfaitement mes murs, le soir elles diffusent une lumière chaude et aérienne
+
+Je suis ravie de mon achat et je conseille vivement Cécile]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>6</id><id_product>167</id_product><id_customer>9</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Cécile JAIME]]></customer_name><title><![CDATA[lAMPADAIRE]]></title><content><![CDATA[ce lampadaire à une allure folle, C'est à  la fois romantique et dans l'air du temps, très bonne qualité de plumes, allumé il diffuse une douce lumière qui inonde la pièce ; très heureuse de cet achat . J'ai découvert ce site, j'en suis ravie et je recommande vivement]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>7</id><id_product>15</id_product><id_customer>35</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Heloise gervais]]></customer_name><title><![CDATA[Superbe suspension]]></title><content><![CDATA[Très jolie suspension aux belles finitions ! Elle habille mon intérieur par un côté chaleureux et design, je ne regrette pas du tout cet achat ! ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>8</id><id_product>199</id_product><id_customer>105</id_customer><id_guest>0</id_guest><customer_name><![CDATA[CELINE GONTHIER]]></customer_name><title><![CDATA[Qualité et design exemplaire]]></title><content><![CDATA[J’ai commandé et reçu cette semaine ce fauteuil. Superbe design scandinave et qualité de fabrication et matériaux exemplaires. Je suis ravie ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>9</id><id_product>199</id_product><id_customer>120</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Margot Ravanello]]></customer_name><title><![CDATA[Magnifique]]></title><content><![CDATA[Commande reçue le lendemain de l’achat !  
+
+Le fauteuil est superbe et donne une allure à la pièce ! ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>10</id><id_product>346</id_product><id_customer>144</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Alexandre  BOULANGER ]]></customer_name><title><![CDATA[Satisfait ]]></title><content><![CDATA[Les fauteuils sont très bien emballés/protégés et je suis satisfait de la qualité de ces derniers. 
+
+Je recommande également le site avec lequel la communication et la commande ont été globalement fluides. ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>11</id><id_product>377</id_product><id_customer>16</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Didier SAMUEL]]></customer_name><title><![CDATA[Magnifique !]]></title><content><![CDATA[Je suis ravi de ces superbes fauteuils commandés sur ce site que je ne connaissais pas. Le service client m'a aidé dans le choix de la couleur car j'hésitais avec le beige. J'ai finalement pris deux fauteuils bleus qui vont trop bien dans mon salon. Rapidité d'expédition. Je recommande vivement sur nouveau concept store !!]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>12</id><id_product>257</id_product><id_customer>175</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Jade  Audrac]]></customer_name><title><![CDATA[Très satisfaite ]]></title><content><![CDATA[J'ai acheté cette suspension en raphia il y a quelque temps et je suis très contente de mon achat. ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>13</id><id_product>13</id_product><id_customer>175</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Jade  Audrac]]></customer_name><title><![CDATA[Magnifique]]></title><content><![CDATA[Cette applique murale donne une touche de Bohème à mon intérieur et j'adore le rendu. Merci !]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>14</id><id_product>350</id_product><id_customer>175</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Jade  Audrac]]></customer_name><title><![CDATA[Satisfaite !]]></title><content><![CDATA[J'ai découvert Pols Potten grâce à MBS Design et je ne suis pas déçu de cette chaise très confortable. Merci beaucoup !]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>15</id><id_product>18</id_product><id_customer>175</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Jade  Audrac]]></customer_name><title><![CDATA[Très pratique ]]></title><content><![CDATA[Je ne regrette pas cet achat. Ce bureau est très fonctionnel et simple à la fois. Je suis ravie !]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>16</id><id_product>280</id_product><id_customer>175</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Jade  Audrac]]></customer_name><title><![CDATA[Enceinte de qualité ]]></title><content><![CDATA[Le design et la qualité de son de cette enceinte est incroyable. Je recommande ce produit !]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>17</id><id_product>423</id_product><id_customer>189</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Charlotte Theraud]]></customer_name><title><![CDATA[Je recommande !]]></title><content><![CDATA[Super suspension fidèle à la photo]]></content><grade>4</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>18</id><id_product>250</id_product><id_customer>188</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Clara guilmin]]></customer_name><title><![CDATA[Super!!]]></title><content><![CDATA[suspension au top, parfaite pour le salon!]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>19</id><id_product>416</id_product><id_customer>189</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Charlotte Theraud]]></customer_name><title><![CDATA[Super]]></title><content><![CDATA[Bonne qualité et bureau très fonctionnel, je recommande !]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>20</id><id_product>199</id_product><id_customer>188</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Clara guilmin]]></customer_name><title><![CDATA[Très sympa!]]></title><content><![CDATA[fauteuil très confortable et magnifique design ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>21</id><id_product>199</id_product><id_customer>203</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Ahlem AKKARI HAMED]]></customer_name><title><![CDATA[fauteuil Peggy Ecru]]></title><content><![CDATA[très joli fauteuil, finition parfaite. Article bien emballé et livraison rapide.
+
+Merci MBS design.]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>22</id><id_product>256</id_product><id_customer>340</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Maud Deligniere]]></customer_name><title><![CDATA[Merci! ]]></title><content><![CDATA[Nous avons choisi ces suspensions pour notre chambre et nous en sommes vraiment ravis. Très belle lumière et super design, elles apportent beaucoup de poésie à la pièce. On est fan! ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+  <field><id>23</id><id_product>168</id_product><id_customer>340</id_customer><id_guest>0</id_guest><customer_name><![CDATA[Maud Deligniere]]></customer_name><title><![CDATA[Achat coup de cœur garanti ]]></title><content><![CDATA[Nous avons craqué sur cette lampe en plume dont le rendu est vraiment réussi. La lumière est chaleureuse et, étonnamment, la lampe prend très peu la poussière et s’époussète très facilement. Beau, malin et pratique comme toujours chez MBS design! Merci ]]></content><grade>5</grade><validate>1</validate><deleted>0</deleted><date_add><![CDATA[2025-09-11 08:24:58]]></date_add></field>
+</fields>
+<sql>
+<![CDATA[CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_compare` (
+  `id_compare` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `id_customer` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id_compare`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_compare_product` (
+  `id_compare` int(10) unsigned NOT NULL,
+  `id_product` int(10) unsigned NOT NULL,
+  `date_add` datetime NOT NULL,
+  `date_upd` datetime NOT NULL,
+  PRIMARY KEY (`id_compare`,`id_product`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review` (
+  `id_product_review` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `id_product` int(10) unsigned NOT NULL,
+  `id_customer` int(10) unsigned NOT NULL,
+  `id_guest` int(10) unsigned DEFAULT NULL,
+  `title` varchar(64) DEFAULT NULL,
+  `content` text NOT NULL,
+  `customer_name` varchar(64) DEFAULT NULL,
+  `grade` float unsigned NOT NULL,
+  `validate` tinyint(1) NOT NULL,
+  `deleted` tinyint(1) NOT NULL,
+  `date_add` datetime NOT NULL,
+  PRIMARY KEY (`id_product_review`),
+  KEY `id_product` (`id_product`),
+  KEY `id_customer` (`id_customer`),
+  KEY `id_guest` (`id_guest`)
+) ENGINE=ENGINE_TYPE AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_criterion` (
+  `id_product_review_criterion` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `id_product_review_criterion_type` tinyint(1) NOT NULL,
+  `active` tinyint(1) NOT NULL,
+  PRIMARY KEY (`id_product_review_criterion`)
+) ENGINE=ENGINE_TYPE AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_criterion_category` (
+  `id_product_review_criterion` int(10) unsigned NOT NULL,
+  `id_category` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id_product_review_criterion`,`id_category`),
+  KEY `id_category` (`id_category`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_criterion_lang` (
+  `id_product_review_criterion` int(10) unsigned NOT NULL,
+  `id_lang` int(10) unsigned NOT NULL,
+  `name` varchar(64) NOT NULL,
+  PRIMARY KEY (`id_product_review_criterion`,`id_lang`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_criterion_product` (
+  `id_product` int(10) unsigned NOT NULL,
+  `id_product_review_criterion` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id_product`,`id_product_review_criterion`),
+  KEY `id_product_review_criterion` (`id_product_review_criterion`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_grade` (
+  `id_product_review_grade` int(11) NOT NULL AUTO_INCREMENT,
+  `id_product_review` int(10) unsigned NOT NULL,
+  `id_product_review_criterion` int(10) unsigned NOT NULL,
+  `grade` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id_product_review_grade`),
+  KEY `id_product_review_criterion` (`id_product_review_criterion`)
+) ENGINE=ENGINE_TYPE AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_report` (
+  `id_product_review` int(10) unsigned NOT NULL,
+  `id_customer` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id_product_review`,`id_customer`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_product_review_usefulness` (
+  `id_product_review` int(10) unsigned NOT NULL,
+  `id_customer` int(10) unsigned NOT NULL,
+  `usefulness` tinyint(3) unsigned NOT NULL,
+  PRIMARY KEY (`id_product_review`,`id_customer`)
+) ENGINE=ENGINE_TYPE DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_wishlist` (
+  `id_wishlist` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `id_customer` int(10) unsigned NOT NULL,
+  `token` varchar(64) NOT NULL,
+  `name` varchar(64) NOT NULL,
+  `counter` int(10) unsigned DEFAULT NULL,
+  `id_shop` int(10) unsigned DEFAULT 1,
+  `id_shop_group` int(10) unsigned DEFAULT 1,
+  `date_add` datetime NOT NULL,
+  `date_upd` datetime NOT NULL,
+  `default` int(10) unsigned DEFAULT 0,
+  PRIMARY KEY (`id_wishlist`)
+) ENGINE=ENGINE_TYPE AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `PREFIX_leofeature_wishlist_product` (
+  `id_wishlist_product` int(11) NOT NULL AUTO_INCREMENT,
+  `id_wishlist` int(10) unsigned NOT NULL,
+  `id_product` int(10) unsigned NOT NULL,
+  `id_product_attribute` int(10) unsigned NOT NULL,
+  `quantity` int(10) unsigned NOT NULL,
+  `priority` int(10) unsigned NOT NULL,
+  PRIMARY KEY (`id_wishlist_product`)
+) ENGINE=ENGINE_TYPE AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+]]></sql>
+
+  <hooks>
+    <hook module="leofeature" hook="displayHeader" position="7" exceptions=""/>
+    <hook module="leofeature" hook="displayBeforeBodyClosingTag" position="4" exceptions=""/>
+    <hook module="leofeature" hook="displayCustomerAccount" position="3" exceptions=""/>
+    <hook module="leofeature" hook="displayBackOfficeHeader" position="11" exceptions=""/>
+    <hook module="leofeature" hook="actionUpdateLangAfter" position="3" exceptions=""/>
+    <hook module="leofeature" hook="actionAdminControllerSetMedia" position="5" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoCartButton" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoCartQuantity" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoCartAttribute" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoProductReviewExtra" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoProductTab" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoProductTabContent" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoProductListReview" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoCompareButton" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoWishlistButton" position="1" exceptions=""/>
+    <hook module="leofeature" hook="displayLeoProducReviewCompare" position="1" exceptions=""/>
+  </hooks>
+</dataSample>

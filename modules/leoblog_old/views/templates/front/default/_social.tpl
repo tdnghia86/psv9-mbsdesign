@@ -1,0 +1,69 @@
+{* 
+* @Module Name: Leo Blog
+* @Website: leotheme.com.com - prestashop template provider
+* @author Leotheme <leotheme@gmail.com>
+* @copyright  Leotheme
+* @description: Content Management
+*}
+
+		<div class="social-wrap">
+			<div class="social-heading"> <b>{l s='Like This' mod='leoblog'}</b> </div>
+			{if $config->get('social_code','')}
+				{$config->get('social_code','')|cleanHtml nofilter}{* HTML form , no escape necessary *}
+			{else}
+			<!-- Twitter Button -->
+			<div class="itemTwitterButton">
+				<a href="https://twitter.com/share" class="twitter-share-button" data-count="horizontal" >
+					{l s='Twitter' mod='leoblog'}
+				</a>
+				<script type="text/javascript" src="//platform.twitter.com/widgets.js"></script>
+			</div>
+
+			 
+			<!-- Facebook Button -->
+			{* <div class="itemFacebookButton">
+				<div id="fb-root"></div>
+				<script type="text/javascript">
+					(function(d, s, id) {
+					  var js, fjs = d.getElementsByTagName(s)[0];
+					  if (d.getElementById(id)) return;
+					  js = d.createElement(s); js.id = id;
+					  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1";
+					  fjs.parentNode.insertBefore(js, fjs);
+					}(document, 'script', 'facebook-jssdk'));
+				</script>
+				<div class="fb-like" data-send="false" data-width="200" data-show-faces="true"></div>
+			</div> *}
+
+			 
+			 	<!-- Google +1 Button -->
+			<div class="itemGooglePlusOneButton">
+				<g:plusone annotation="inline" width="120"></g:plusone>
+				<script type="text/javascript">
+				  (function() {
+				  	window.___gcfg = { lang: 'en' }; // Define button default language here
+				    var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
+				    po.src = 'https://apis.google.com/js/plusone.js';
+				    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
+				  })();
+				</script>
+			</div>
+			{/if}
+		</div>	 
+		
+		{if Configuration::get('LEOBLOG_SHARE_FB')}
+			<div class="facebook">
+				<a href="http://www.facebook.com/sharer.php?u={$smarty.server.HTTP_HOST|escape:'htmlall':'UTF-8'}{$smarty.server.REQUEST_URI|escape:'htmlall':'UTF-8'}">
+					<svg viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+						<path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 
+						12.42-50.06 52.24-50.06H293V6.26S259.36 0 225.36 
+						0c-73.22 0-121.14 44.38-121.14 124.72v70.62H22.89V288h81.33v224h100.2V288z"/>
+					</svg>
+					<span>{l s='Facebook' mod='leoblog'}</span>
+				</a>
+			</div>
+		{/if}
+
+
+
+
